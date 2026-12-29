@@ -28,9 +28,9 @@ msgid "Data Requirement Status"
 msgstr ""
 
 #. module: ssi_odoo_implementation_data_requirement
-#: model:ir.model.fields,field_description:ssi_odoo_implementation_data_requirement.field_odoo_deployment__data_requirement_ids
-#: model:ir.model.fields,field_description:ssi_odoo_implementation_data_requirement.field_odoo_feature_issue__data_requirement_ids
-#: model:ir.model.fields,field_description:ssi_odoo_implementation_data_requirement.field_odoo_implementation__data_requirement_ids
+#: model:ir.model.fields,field_description:ssi_odoo_implementation_data_requirement.field_odoo_deployment__data_requirement_document_ids
+#: model:ir.model.fields,field_description:ssi_odoo_implementation_data_requirement.field_odoo_feature_issue__data_requirement_document_ids
+#: model:ir.model.fields,field_description:ssi_odoo_implementation_data_requirement.field_odoo_implementation__data_requirement_document_ids
 msgid "Data Requirements"
 msgstr ""
 
