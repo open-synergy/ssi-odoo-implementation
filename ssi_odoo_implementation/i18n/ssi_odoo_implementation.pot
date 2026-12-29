@@ -1139,6 +1139,19 @@ msgid "Fork Point"
 msgstr ""
 
 #. module: ssi_odoo_implementation
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_change_request__note
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_configuration_change_record__note
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_deployment__note
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_feature_implementation__note
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_feature_issue__note
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_implementation__note
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_use_case_specification__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_odoo_implementation
 #: model_terms:ir.ui.view,arch_db:ssi_odoo_implementation.odoo_implementation_view_form
 msgid "Get Available Modules"
 msgstr ""
@@ -2257,6 +2270,22 @@ msgid "Partner"
 msgstr ""
 
 #. module: ssi_odoo_implementation
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_change_request__company_partner_id
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_configuration_change_record__company_partner_id
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_deployment__company_partner_id
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_feature_implementation__company_partner_id
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_feature_issue__company_partner_id
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_implementation__company_partner_id
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_use_case_specification__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_odoo_implementation
 #: model:ir.model.fields,field_description:ssi_odoo_implementation.field_odoo_change_request__policy_template_id
 #: model:ir.model.fields,field_description:ssi_odoo_implementation.field_odoo_configuration_change_record__policy_template_id
 #: model:ir.model.fields,field_description:ssi_odoo_implementation.field_odoo_deployment__policy_template_id
@@ -3018,6 +3047,22 @@ msgstr ""
 #. module: ssi_odoo_implementation
 #: model_terms:ir.ui.view,arch_db:ssi_odoo_implementation.odoo_feature_view_search
 msgid "Without Specific Use Case"
+msgstr ""
+
+#. module: ssi_odoo_implementation
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_change_request__state
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_configuration_change_record__state
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_deployment__state
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_feature_implementation__state
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_feature_issue__state
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_implementation__state
+#: model:ir.model.fields,help:ssi_odoo_implementation.field_odoo_use_case_specification__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_odoo_implementation
