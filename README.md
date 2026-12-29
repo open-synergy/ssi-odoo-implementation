@@ -18,13 +18,13 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_odoo_implementation](ssi_odoo_implementation/) | 14.0.5.27.0 |  | Odoo Implementation
-[ssi_odoo_implementation_data_requirement](ssi_odoo_implementation_data_requirement/) | 14.0.1.2.0 |  | Odoo Implementation - Data Requirement Integration
-[ssi_odoo_implementation_git](ssi_odoo_implementation_git/) | 14.0.2.2.0 |  | Odoo Implementation - Git Integration
-[ssi_odoo_implementation_infrastructure](ssi_odoo_implementation_infrastructure/) | 14.0.2.2.0 |  | Odoo Implementation - Infrastructure Integration
-[ssi_odoo_implementation_operating_unit](ssi_odoo_implementation_operating_unit/) | 14.0.1.0.0 |  | Odoo Implementation + Operating Unit
-[ssi_odoo_implementation_project](ssi_odoo_implementation_project/) | 14.0.1.7.0 |  | Odoo Implementation - Project Integration
-[ssi_odoo_implementation_work_log](ssi_odoo_implementation_work_log/) | 14.0.1.7.0 |  | Odoo Implementation - Work Log Integration
+[ssi_odoo_implementation](ssi_odoo_implementation/) | 14.0.5.27.1 |  | Odoo Implementation
+[ssi_odoo_implementation_data_requirement](ssi_odoo_implementation_data_requirement/) | 14.0.1.2.1 |  | Odoo Implementation - Data Requirement Integration
+[ssi_odoo_implementation_git](ssi_odoo_implementation_git/) | 14.0.2.2.1 |  | Odoo Implementation - Git Integration
+[ssi_odoo_implementation_infrastructure](ssi_odoo_implementation_infrastructure/) | 14.0.2.2.1 |  | Odoo Implementation - Infrastructure Integration
+[ssi_odoo_implementation_operating_unit](ssi_odoo_implementation_operating_unit/) | 14.0.1.0.1 |  | Odoo Implementation + Operating Unit
+[ssi_odoo_implementation_project](ssi_odoo_implementation_project/) | 14.0.1.7.1 |  | Odoo Implementation - Project Integration
+[ssi_odoo_implementation_work_log](ssi_odoo_implementation_work_log/) | 14.0.1.7.1 |  | Odoo Implementation - Work Log Integration
 
 [//]: # (end addons)
 
